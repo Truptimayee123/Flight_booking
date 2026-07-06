@@ -1,0 +1,22 @@
+{
+  "name": "flight-booking",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "smoke": "cucumber-js --tags @smoke",
+    "regression": "cucumber-js --tags @regression"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^26.1.0",
+    "multiple-cucumber-html-reporter": "^3.9.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

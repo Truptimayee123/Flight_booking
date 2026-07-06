@@ -1,0 +1,201 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "flight-booking;book-one-way-flight-successfully",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Book one way flight successfully",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1052309099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "User opens flight booking application",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3211722200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User accepts cookies",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 138119200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User selects departure city \"bangalore\"",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3474496099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "User selects arrival city \"hyderabad\"",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2239686399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "User selects departure date",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1221219100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "User adds one adult traveller",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3341307600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "User searches available flights",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2353822899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "User books first available flight",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8830148499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "User enters primary passenger details",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3254350999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "User enters secondary passenger details",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169901399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "User accepts booking terms",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:99"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 127998299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "User confirms booking",
+            "match": {
+              "location": "features\\stepDefinitions\\flightBookingSteps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 74316899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 482811699
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "flight-booking",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Flight Booking",
+    "tags": [],
+    "uri": "features\\flightBooking.feature"
+  }
+]

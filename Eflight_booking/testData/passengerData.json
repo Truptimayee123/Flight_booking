@@ -1,0 +1,18 @@
+{
+  "primaryPassenger": {
+    "title": "Mr",
+    "firstName": "abc",
+    "lastName": "ttt",
+    "email": "abc.ttt@gmail.com",
+    "phone": "1234567892",
+    "countryCode": "91",
+    "nationality": "IN"
+  },
+
+  "secondaryPassenger": {
+    "title": "Mr",
+    "firstName": "vbn",
+    "lastName": "mmm",
+    "nationality": "IN"
+  }
+}
